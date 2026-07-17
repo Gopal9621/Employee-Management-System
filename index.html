@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Employee Management System</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="header-container">
+
+<h1>
+
+<i class="fa-solid fa-users"></i>
+
+Employee Management System
+
+</h1>
+
+</div>
+
+</header>
+
+<main class="container">
+
+<!-- Dashboard -->
+
+<section class="dashboard">
+
+<div class="card">
+
+<h2 id="totalEmployee">0</h2>
+
+<p>Total Employees</p>
+
+</div>
+
+<div class="card">
+
+<h2 id="totalDepartment">0</h2>
+
+<p>Departments</p>
+
+</div>
+
+<div class="card">
+
+<h2 id="averageSalary">0</h2>
+
+<p>Average Salary</p>
+
+</div>
+
+</section>
+
+<!-- Search -->
+
+<section class="search-section">
+
+<input
+type="text"
+id="search"
+placeholder="Search Employee by Name">
+
+<select id="departmentFilter">
+
+<option value="">All Departments</option>
+
+<option value="HR">HR</option>
+
+<option value="IT">IT</option>
+
+<option value="Finance">Finance</option>
+
+<option value="Sales">Sales</option>
+
+<option value="Marketing">Marketing</option>
+
+</select>
+
+<select id="sortEmployee">
+
+<option value="">Sort By</option>
+
+<option value="nameAsc">Name (A-Z)</option>
+
+<option value="nameDesc">Name (Z-A)</option>
+
+<option value="salaryLow">Salary Low → High</option>
+
+<option value="salaryHigh">Salary High → Low</option>
+
+</select>
+
+</section>
+
+<!-- Employee Form -->
+
+<section class="form-section">
+
+<form id="employeeForm">
+
+<input
+type="text"
+id="name"
+placeholder="Employee Name"
+required>
+
+<input
+type="email"
+id="email"
+placeholder="Email Address"
+required>
+
+<select
+id="department"
+required>
+
+<option value="">Select Department</option>
+
+<option>HR</option>
+
+<option>IT</option>
+
+<option>Finance</option>
+
+<option>Sales</option>
+
+<option>Marketing</option>
+
+</select>
+
+<input
+type="text"
+id="position"
+placeholder="Position"
+required>
+
+<input
+type="number"
+id="salary"
+placeholder="Salary"
+required>
+
+<button type="submit">
+
+Add Employee
+
+</button>
+
+<button type="reset">
+
+Reset
+
+</button>
+
+</form>
+
+</section>
+
+<!-- Employee Table -->
+
+<section class="table-section">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>Name</th>
+
+<th>Email</th>
+
+<th>Department</th>
+
+<th>Position</th>
+
+<th>Salary</th>
+
+<th>Actions</th>
+
+</tr>
+
+</thead>
+
+<tbody id="employeeTable">
+
+    </tbody>
+
+</table>
+
+</section>
+
+</main>
+
+<footer>
+
+<div class="footer-container">
+
+<p>
+
+© 2026 Employee Management System |
+Developed by Gopal Verma
+
+</p>
+
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
